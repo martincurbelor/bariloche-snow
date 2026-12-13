@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:56:28.372230+00:00",
+  "generated_at": "2026-12-13T06:30:36.659512+00:00",
   "location": {
     "name": "Cerro Catedral",
     "lat": -41.17,
@@ -73626,12 +73626,30 @@
           "freezing_level_min_m": null,
           "freezing_level_max_m": null,
           "temp_850hpa_mean_c": null
+        },
+        {
+          "date": "2026-12-12",
+          "snow_cm": 0,
+          "precip_mm": 9.4,
+          "rain_mm": 9.4,
+          "temp_max_c": 8.5,
+          "temp_min_c": 0.4,
+          "temp_mean_c": 3.4,
+          "wind_max_kmh": 19.6,
+          "wind_gust_kmh": 72.7,
+          "snow_depth_max_m": 0.0,
+          "snow_depth_mean_m": 0.0,
+          "snow_depth_end_m": 0.0,
+          "freezing_level_mean_m": null,
+          "freezing_level_min_m": null,
+          "freezing_level_max_m": null,
+          "temp_850hpa_mean_c": null
         }
       ],
       "summary": {
         "season_total_snow_cm": 449.9,
-        "season_total_precip_mm": 1134.9,
-        "season_total_rain_mm": 493.8,
+        "season_total_precip_mm": 1144.3,
+        "season_total_rain_mm": 503.2,
         "days_with_snowfall_>=1cm": 61,
         "peak_snow_depth_m": 1.61,
         "peak_snow_depth_date": "2026-09-02",
