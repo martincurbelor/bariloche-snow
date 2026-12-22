@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:56:36.763344+00:00",
+  "generated_at": "2026-12-22T21:31:41.027723+00:00",
   "webcams": [
     {
       "name": "Punta Princesa",
@@ -38,8 +38,12 @@
       "country": "Argentina",
       "elevation_m": 2405,
       "snow_report": {
-        "scraped_at": "2026-12-22T15:56:36.895148+00:00",
-        "error": "403 Client Error: Forbidden for url: https://www.snow-forecast.com/resorts/Catedral/snow-report"
+        "upper_snow_cm": null,
+        "lower_snow_cm": null,
+        "last_7days_cm": null,
+        "last_24h_cm": null,
+        "resort_status": "Resort Closed",
+        "scraped_at": "2026-12-22T21:31:43.136066+00:00"
       },
       "forecast": [
         {
@@ -59,7 +63,7 @@
               "temp_c": 1.0,
               "wind_kmh": 12.3,
               "wind_dir": "W",
-              "freeze_m": 2156.7,
+              "freeze_m": 2158.3,
               "visibility_m": 12053.3,
               "rain_mm": 0.7
             },
@@ -68,7 +72,7 @@
               "temp_c": 4.3,
               "wind_kmh": 18.9,
               "wind_dir": "WNW",
-              "freeze_m": 2311.7,
+              "freeze_m": 2303.3,
               "visibility_m": 7210.0,
               "rain_mm": 2.5
             },
@@ -101,7 +105,7 @@
               "temp_c": -0.3,
               "wind_kmh": 8.9,
               "wind_dir": "W",
-              "freeze_m": 2068.3,
+              "freeze_m": 2081.7,
               "visibility_m": 26680.0,
               "rain_mm": 0.1
             },
@@ -110,7 +114,7 @@
               "temp_c": 3.0,
               "wind_kmh": 11.5,
               "wind_dir": "WNW",
-              "freeze_m": 2156.7,
+              "freeze_m": 2181.7,
               "visibility_m": 7833.3,
               "rain_mm": 2.8
             },
@@ -119,7 +123,7 @@
               "temp_c": -0.7,
               "wind_kmh": 5.2,
               "wind_dir": "W",
-              "freeze_m": 2108.3,
+              "freeze_m": 2136.7,
               "visibility_m": 8216.7,
               "rain_mm": 3.6
             }
@@ -143,7 +147,7 @@
               "temp_c": -1.0,
               "wind_kmh": 6.7,
               "wind_dir": "WNW",
-              "freeze_m": 2055.0,
+              "freeze_m": 2038.3,
               "visibility_m": 9853.3,
               "rain_mm": 1.5
             },
@@ -152,7 +156,7 @@
               "temp_c": 3.4,
               "wind_kmh": 17.8,
               "wind_dir": "WNW",
-              "freeze_m": 2160.0,
+              "freeze_m": 2200.0,
               "visibility_m": 10870.0,
               "rain_mm": 1.5
             },
@@ -161,7 +165,7 @@
               "temp_c": 0.1,
               "wind_kmh": 10.5,
               "wind_dir": "NW",
-              "freeze_m": 2198.3,
+              "freeze_m": 2226.7,
               "visibility_m": 3093.3,
               "rain_mm": 10.3
             }
@@ -185,7 +189,7 @@
               "temp_c": 0.2,
               "wind_kmh": 8.9,
               "wind_dir": "W",
-              "freeze_m": 2226.7,
+              "freeze_m": 2248.3,
               "visibility_m": 10340.0,
               "rain_mm": 1.6
             },
@@ -194,7 +198,7 @@
               "temp_c": 3.4,
               "wind_kmh": 21.0,
               "wind_dir": "WSW",
-              "freeze_m": 2226.7,
+              "freeze_m": 2303.3,
               "visibility_m": 19180.0,
               "rain_mm": 0.4
             },
@@ -203,7 +207,7 @@
               "temp_c": -1.1,
               "wind_kmh": 13.0,
               "wind_dir": "WSW",
-              "freeze_m": 2211.7,
+              "freeze_m": 2188.3,
               "visibility_m": 8996.7,
               "rain_mm": 1.5
             }
@@ -227,7 +231,7 @@
               "temp_c": 0.6,
               "wind_kmh": 17.9,
               "wind_dir": "WSW",
-              "freeze_m": 3630.0,
+              "freeze_m": 3283.3,
               "visibility_m": 16120.0,
               "rain_mm": 0.5
             },
@@ -236,7 +240,7 @@
               "temp_c": 6.1,
               "wind_kmh": 18.7,
               "wind_dir": "WSW",
-              "freeze_m": 3565.0,
+              "freeze_m": 3730.0,
               "visibility_m": 74316.7,
               "rain_mm": 0.0
             },
@@ -245,7 +249,7 @@
               "temp_c": 3.3,
               "wind_kmh": 10.4,
               "wind_dir": "SW",
-              "freeze_m": 3636.7,
+              "freeze_m": 3598.3,
               "visibility_m": 67436.7,
               "rain_mm": 0.0
             }
@@ -269,7 +273,7 @@
               "temp_c": 3.4,
               "wind_kmh": 2.7,
               "wind_dir": "NE",
-              "freeze_m": 3710.0,
+              "freeze_m": 3831.7,
               "visibility_m": 18630.0,
               "rain_mm": 0.0
             },
@@ -278,7 +282,7 @@
               "temp_c": 12.2,
               "wind_kmh": 7.8,
               "wind_dir": "N",
-              "freeze_m": 3715.0,
+              "freeze_m": 3915.0,
               "visibility_m": 80386.7,
               "rain_mm": 0.0
             },
@@ -287,7 +291,7 @@
               "temp_c": 9.4,
               "wind_kmh": 4.8,
               "wind_dir": "SW",
-              "freeze_m": 3585.0,
+              "freeze_m": 3830.0,
               "visibility_m": 78053.3,
               "rain_mm": 0.0
             }
@@ -311,7 +315,7 @@
               "temp_c": 7.9,
               "wind_kmh": 5.4,
               "wind_dir": "SW",
-              "freeze_m": 3900.0,
+              "freeze_m": 3650.0,
               "visibility_m": 80610.0,
               "rain_mm": 0.0
             },
@@ -320,7 +324,7 @@
               "temp_c": 14.1,
               "wind_kmh": 10.2,
               "wind_dir": "WSW",
-              "freeze_m": 4126.7,
+              "freeze_m": 3875.0,
               "visibility_m": 81853.3,
               "rain_mm": 0.0
             },
@@ -329,7 +333,7 @@
               "temp_c": 7.7,
               "wind_kmh": 6.9,
               "wind_dir": "SW",
-              "freeze_m": 4146.7,
+              "freeze_m": 4205.0,
               "visibility_m": 74636.7,
               "rain_mm": 0.0
             }
@@ -353,7 +357,7 @@
               "temp_c": 4.0,
               "wind_kmh": 10.1,
               "wind_dir": "SW",
-              "freeze_m": 3214.6,
+              "freeze_m": 3750.0,
               "visibility_m": 66386.7,
               "rain_mm": 0.0
             },
@@ -362,7 +366,7 @@
               "temp_c": 7.8,
               "wind_kmh": 18.6,
               "wind_dir": "WSW",
-              "freeze_m": 2603.3,
+              "freeze_m": 3366.7,
               "visibility_m": 36970.0,
               "rain_mm": 0.0
             },
@@ -371,7 +375,7 @@
               "temp_c": 2.1,
               "wind_kmh": 14.8,
               "wind_dir": "SW",
-              "freeze_m": 3028.3,
+              "freeze_m": 3731.7,
               "visibility_m": 54416.7,
               "rain_mm": 0.0
             }
@@ -395,7 +399,7 @@
               "temp_c": 1.0,
               "wind_kmh": 4.0,
               "wind_dir": "SW",
-              "freeze_m": 2045.0,
+              "freeze_m": 3831.7,
               "visibility_m": 61636.7,
               "rain_mm": 0.0
             },
@@ -404,7 +408,7 @@
               "temp_c": 9.5,
               "wind_kmh": 3.9,
               "wind_dir": "W",
-              "freeze_m": 1968.3,
+              "freeze_m": 3921.7,
               "visibility_m": 79580.0,
               "rain_mm": 0.0
             },
@@ -413,7 +417,7 @@
               "temp_c": 7.6,
               "wind_kmh": 4.1,
               "wind_dir": "SW",
-              "freeze_m": 1896.7,
+              "freeze_m": 4095.0,
               "visibility_m": 75863.3,
               "rain_mm": 0.0
             }
@@ -437,7 +441,7 @@
               "temp_c": 7.5,
               "wind_kmh": 5.6,
               "wind_dir": "SW",
-              "freeze_m": 1736.7,
+              "freeze_m": 3993.3,
               "visibility_m": 74720.0,
               "rain_mm": 0.0
             },
@@ -446,7 +450,7 @@
               "temp_c": 14.3,
               "wind_kmh": 2.6,
               "wind_dir": "WSW",
-              "freeze_m": 2678.3,
+              "freeze_m": 3561.7,
               "visibility_m": 80003.3,
               "rain_mm": 0.0
             },
@@ -455,7 +459,7 @@
               "temp_c": 11.2,
               "wind_kmh": 3.0,
               "wind_dir": "SSW",
-              "freeze_m": 3395.0,
+              "freeze_m": 3461.7,
               "visibility_m": 74256.7,
               "rain_mm": 0.0
             }
@@ -479,7 +483,7 @@
               "temp_c": 8.8,
               "wind_kmh": 9.2,
               "wind_dir": "ENE",
-              "freeze_m": 4031.7,
+              "freeze_m": 3731.7,
               "visibility_m": 76220.0,
               "rain_mm": 0.0
             },
@@ -488,7 +492,7 @@
               "temp_c": 15.5,
               "wind_kmh": 9.3,
               "wind_dir": "NE",
-              "freeze_m": 3921.7,
+              "freeze_m": 3775.0,
               "visibility_m": 80086.7,
               "rain_mm": 0.0
             },
@@ -497,7 +501,7 @@
               "temp_c": 13.0,
               "wind_kmh": 2.6,
               "wind_dir": "NE",
-              "freeze_m": 3636.7,
+              "freeze_m": 3686.7,
               "visibility_m": 76670.0,
               "rain_mm": 0.0
             }
@@ -521,7 +525,7 @@
               "temp_c": 11.1,
               "wind_kmh": 2.7,
               "wind_dir": "NW",
-              "freeze_m": 3761.7,
+              "freeze_m": 3730.0,
               "visibility_m": 75450.0,
               "rain_mm": 0.0
             },
@@ -530,7 +534,7 @@
               "temp_c": 14.8,
               "wind_kmh": 10.8,
               "wind_dir": "W",
-              "freeze_m": 3820.0,
+              "freeze_m": 3746.7,
               "visibility_m": 71223.3,
               "rain_mm": 0.0
             },
@@ -539,7 +543,7 @@
               "temp_c": 9.5,
               "wind_kmh": 8.9,
               "wind_dir": "SW",
-              "freeze_m": 3776.7,
+              "freeze_m": 3860.0,
               "visibility_m": 23800.0,
               "rain_mm": 0.0
             }
@@ -563,7 +567,7 @@
               "temp_c": 7.4,
               "wind_kmh": 6.7,
               "wind_dir": "SW",
-              "freeze_m": 4073.3,
+              "freeze_m": 3950.0,
               "visibility_m": 22946.7,
               "rain_mm": 0.0
             },
@@ -572,7 +576,7 @@
               "temp_c": 14.0,
               "wind_kmh": 10.9,
               "wind_dir": "SW",
-              "freeze_m": 4120.0,
+              "freeze_m": 3800.0,
               "visibility_m": 68203.3,
               "rain_mm": 0.0
             },
@@ -581,7 +585,7 @@
               "temp_c": 9.3,
               "wind_kmh": 6.1,
               "wind_dir": "SW",
-              "freeze_m": 4168.3,
+              "freeze_m": 4048.3,
               "visibility_m": 72996.7,
               "rain_mm": 0.0
             }
@@ -605,7 +609,7 @@
               "temp_c": 9.5,
               "wind_kmh": 8.5,
               "wind_dir": "ENE",
-              "freeze_m": 3985.0,
+              "freeze_m": 3760.0,
               "visibility_m": 71753.3,
               "rain_mm": 0.0
             },
@@ -614,7 +618,7 @@
               "temp_c": 16.2,
               "wind_kmh": 11.4,
               "wind_dir": "NE",
-              "freeze_m": 3780.0,
+              "freeze_m": 3455.0,
               "visibility_m": 78790.0,
               "rain_mm": 0.0
             },
@@ -623,7 +627,7 @@
               "temp_c": 13.4,
               "wind_kmh": 6.9,
               "wind_dir": "NE",
-              "freeze_m": 3848.3,
+              "freeze_m": 3668.3,
               "visibility_m": 74810.0,
               "rain_mm": 0.0
             }
@@ -1681,8 +1685,12 @@
       "country": "Argentina",
       "elevation_m": 3430,
       "snow_report": {
-        "scraped_at": "2026-12-22T15:56:41.727770+00:00",
-        "error": "403 Client Error: Forbidden for url: https://www.snow-forecast.com/resorts/Las-Lenas/snow-report"
+        "upper_snow_cm": null,
+        "lower_snow_cm": null,
+        "last_7days_cm": null,
+        "last_24h_cm": null,
+        "resort_status": "Resort Closed",
+        "scraped_at": "2026-12-22T21:31:48.319151+00:00"
       },
       "forecast": [
         {
@@ -1711,7 +1719,7 @@
               "temp_c": 10.4,
               "wind_kmh": 11.2,
               "wind_dir": "WNW",
-              "freeze_m": 3720.0,
+              "freeze_m": 3735.0,
               "visibility_m": 20123.3,
               "rain_mm": 0.2
             },
@@ -1720,7 +1728,7 @@
               "temp_c": 7.0,
               "wind_kmh": 6.5,
               "wind_dir": "W",
-              "freeze_m": 3458.3,
+              "freeze_m": 3470.0,
               "visibility_m": 22760.0,
               "rain_mm": 0.1
             }
@@ -1744,7 +1752,7 @@
               "temp_c": 4.5,
               "wind_kmh": 3.9,
               "wind_dir": "W",
-              "freeze_m": 3276.7,
+              "freeze_m": 3286.7,
               "visibility_m": 11923.3,
               "rain_mm": 0.0
             },
@@ -1762,7 +1770,7 @@
               "temp_c": 4.7,
               "wind_kmh": 6.3,
               "wind_dir": "WSW",
-              "freeze_m": 2963.3,
+              "freeze_m": 2980.0,
               "visibility_m": 6326.7,
               "rain_mm": 4.3
             }
@@ -1786,7 +1794,7 @@
               "temp_c": 3.9,
               "wind_kmh": 5.0,
               "wind_dir": "SSW",
-              "freeze_m": 3425.0,
+              "freeze_m": 3415.0,
               "visibility_m": 21510.0,
               "rain_mm": 0.0
             },
@@ -1795,7 +1803,7 @@
               "temp_c": 10.2,
               "wind_kmh": 11.1,
               "wind_dir": "WNW",
-              "freeze_m": 3665.0,
+              "freeze_m": 3708.3,
               "visibility_m": 29606.7,
               "rain_mm": 0.0
             },
@@ -1804,7 +1812,7 @@
               "temp_c": 7.6,
               "wind_kmh": 6.9,
               "wind_dir": "WNW",
-              "freeze_m": 3466.7,
+              "freeze_m": 3596.7,
               "visibility_m": 35676.7,
               "rain_mm": 0.0
             }
@@ -1828,7 +1836,7 @@
               "temp_c": 5.6,
               "wind_kmh": 4.1,
               "wind_dir": "W",
-              "freeze_m": 3126.7,
+              "freeze_m": 3326.7,
               "visibility_m": 25326.7,
               "rain_mm": 0.1
             },
@@ -1837,7 +1845,7 @@
               "temp_c": 4.9,
               "wind_kmh": 11.5,
               "wind_dir": "W",
-              "freeze_m": 2700.0,
+              "freeze_m": 2710.0,
               "visibility_m": 5443.3,
               "rain_mm": 8.3
             },
@@ -1846,7 +1854,7 @@
               "temp_c": 3.3,
               "wind_kmh": 5.5,
               "wind_dir": "SW",
-              "freeze_m": 3038.3,
+              "freeze_m": 2926.7,
               "visibility_m": 21146.7,
               "rain_mm": 1.0
             }
@@ -1870,7 +1878,7 @@
               "temp_c": 4.7,
               "wind_kmh": 3.8,
               "wind_dir": "SSE",
-              "freeze_m": 3928.3,
+              "freeze_m": 3996.7,
               "visibility_m": 4700.0,
               "rain_mm": 0.0
             },
@@ -1879,7 +1887,7 @@
               "temp_c": 14.7,
               "wind_kmh": 3.9,
               "wind_dir": "NW",
-              "freeze_m": 4168.3,
+              "freeze_m": 4201.7,
               "visibility_m": 6346.7,
               "rain_mm": 0.0
             },
@@ -1888,7 +1896,7 @@
               "temp_c": 12.2,
               "wind_kmh": 3.7,
               "wind_dir": "NW",
-              "freeze_m": 4215.0,
+              "freeze_m": 4295.0,
               "visibility_m": 49743.3,
               "rain_mm": 0.0
             }
@@ -1912,7 +1920,7 @@
               "temp_c": 10.3,
               "wind_kmh": 4.8,
               "wind_dir": "ESE",
-              "freeze_m": 4241.7,
+              "freeze_m": 4290.0,
               "visibility_m": 62396.7,
               "rain_mm": 0.0
             },
@@ -1921,7 +1929,7 @@
               "temp_c": 17.2,
               "wind_kmh": 5.8,
               "wind_dir": "WNW",
-              "freeze_m": 4223.3,
+              "freeze_m": 4303.3,
               "visibility_m": 65876.7,
               "rain_mm": 0.0
             },
@@ -1930,7 +1938,7 @@
               "temp_c": 12.4,
               "wind_kmh": 3.4,
               "wind_dir": "NE",
-              "freeze_m": 4118.3,
+              "freeze_m": 4296.7,
               "visibility_m": 62790.0,
               "rain_mm": 0.0
             }
@@ -1954,7 +1962,7 @@
               "temp_c": 8.8,
               "wind_kmh": 3.6,
               "wind_dir": "NE",
-              "freeze_m": 3975.0,
+              "freeze_m": 4330.0,
               "visibility_m": 3770.0,
               "rain_mm": 0.0
             },
@@ -1963,7 +1971,7 @@
               "temp_c": 16.6,
               "wind_kmh": 5.5,
               "wind_dir": "NNW",
-              "freeze_m": 4086.7,
+              "freeze_m": 4455.0,
               "visibility_m": 23376.7,
               "rain_mm": 0.0
             },
@@ -1972,7 +1980,7 @@
               "temp_c": 13.4,
               "wind_kmh": 2.0,
               "wind_dir": "NNW",
-              "freeze_m": 4131.7,
+              "freeze_m": 4451.7,
               "visibility_m": 49150.0,
               "rain_mm": 0.0
             }
@@ -1996,7 +2004,7 @@
               "temp_c": 9.8,
               "wind_kmh": 3.5,
               "wind_dir": "SSE",
-              "freeze_m": 4184.6,
+              "freeze_m": 4235.0,
               "visibility_m": 49796.7,
               "rain_mm": 0.0
             },
@@ -2005,7 +2013,7 @@
               "temp_c": 16.7,
               "wind_kmh": 9.9,
               "wind_dir": "WNW",
-              "freeze_m": 4273.3,
+              "freeze_m": 4146.7,
               "visibility_m": 20346.7,
               "rain_mm": 0.0
             },
@@ -2014,7 +2022,7 @@
               "temp_c": 12.9,
               "wind_kmh": 6.0,
               "wind_dir": "WSW",
-              "freeze_m": 4456.7,
+              "freeze_m": 4355.4,
               "visibility_m": 39800.0,
               "rain_mm": 0.0
             }
@@ -2038,7 +2046,7 @@
               "temp_c": 9.2,
               "wind_kmh": 2.9,
               "wind_dir": "W",
-              "freeze_m": 4298.3,
+              "freeze_m": 4068.3,
               "visibility_m": 5333.3,
               "rain_mm": 0.0
             },
@@ -2047,7 +2055,7 @@
               "temp_c": 17.4,
               "wind_kmh": 4.9,
               "wind_dir": "NW",
-              "freeze_m": 4090.0,
+              "freeze_m": 4261.7,
               "visibility_m": 8886.7,
               "rain_mm": 0.0
             },
@@ -2056,7 +2064,7 @@
               "temp_c": 14.3,
               "wind_kmh": 5.9,
               "wind_dir": "ENE",
-              "freeze_m": 4295.0,
+              "freeze_m": 4396.7,
               "visibility_m": 12996.7,
               "rain_mm": 0.0
             }
@@ -2080,7 +2088,7 @@
               "temp_c": 12.2,
               "wind_kmh": 2.7,
               "wind_dir": "SE",
-              "freeze_m": 4246.7,
+              "freeze_m": 4195.0,
               "visibility_m": 57210.0,
               "rain_mm": 0.0
             },
@@ -2089,7 +2097,7 @@
               "temp_c": 18.7,
               "wind_kmh": 8.2,
               "wind_dir": "WNW",
-              "freeze_m": 4333.3,
+              "freeze_m": 4425.0,
               "visibility_m": 31653.3,
               "rain_mm": 0.0
             },
@@ -2098,7 +2106,7 @@
               "temp_c": 14.5,
               "wind_kmh": 3.4,
               "wind_dir": "WNW",
-              "freeze_m": 4308.3,
+              "freeze_m": 4301.7,
               "visibility_m": 48030.0,
               "rain_mm": 0.0
             }
@@ -2122,7 +2130,7 @@
               "temp_c": 13.5,
               "wind_kmh": 4.4,
               "wind_dir": "E",
-              "freeze_m": 4326.7,
+              "freeze_m": 4228.3,
               "visibility_m": 59850.0,
               "rain_mm": 0.0
             },
@@ -2131,7 +2139,7 @@
               "temp_c": 19.1,
               "wind_kmh": 7.8,
               "wind_dir": "WNW",
-              "freeze_m": 4341.7,
+              "freeze_m": 4240.0,
               "visibility_m": 62666.7,
               "rain_mm": 0.0
             },
@@ -2140,7 +2148,7 @@
               "temp_c": 14.5,
               "wind_kmh": 2.9,
               "wind_dir": "SSE",
-              "freeze_m": 4265.0,
+              "freeze_m": 4230.0,
               "visibility_m": 54846.7,
               "rain_mm": 0.0
             }
@@ -2164,7 +2172,7 @@
               "temp_c": 10.9,
               "wind_kmh": 3.6,
               "wind_dir": "SE",
-              "freeze_m": 4056.7,
+              "freeze_m": 4118.3,
               "visibility_m": 55753.3,
               "rain_mm": 0.0
             },
@@ -2173,7 +2181,7 @@
               "temp_c": 17.1,
               "wind_kmh": 10.3,
               "wind_dir": "WNW",
-              "freeze_m": 4043.3,
+              "freeze_m": 4258.3,
               "visibility_m": 58520.0,
               "rain_mm": 0.0
             },
@@ -2182,7 +2190,7 @@
               "temp_c": 13.0,
               "wind_kmh": 4.9,
               "wind_dir": "SW",
-              "freeze_m": 4193.3,
+              "freeze_m": 4068.3,
               "visibility_m": 39230.0,
               "rain_mm": 0.0
             }
@@ -2206,7 +2214,7 @@
               "temp_c": 10.7,
               "wind_kmh": 3.6,
               "wind_dir": "ESE",
-              "freeze_m": 4213.3,
+              "freeze_m": 4341.7,
               "visibility_m": 1730.0,
               "rain_mm": 0.0
             },
@@ -2215,7 +2223,7 @@
               "temp_c": 18.8,
               "wind_kmh": 9.0,
               "wind_dir": "WNW",
-              "freeze_m": 4438.3,
+              "freeze_m": 4313.3,
               "visibility_m": 16853.3,
               "rain_mm": 0.0
             },
@@ -2224,7 +2232,7 @@
               "temp_c": 15.2,
               "wind_kmh": 3.7,
               "wind_dir": "NW",
-              "freeze_m": 4525.0,
+              "freeze_m": 4260.0,
               "visibility_m": 48800.0,
               "rain_mm": 0.0
             }
@@ -2248,7 +2256,7 @@
               "temp_c": 14.1,
               "wind_kmh": 4.9,
               "wind_dir": "E",
-              "freeze_m": 4543.3,
+              "freeze_m": 4050.0,
               "visibility_m": 59310.0,
               "rain_mm": 0.0
             },
@@ -2257,7 +2265,7 @@
               "temp_c": 21.3,
               "wind_kmh": 9.3,
               "wind_dir": "WNW",
-              "freeze_m": 4566.7,
+              "freeze_m": 4078.3,
               "visibility_m": 62183.3,
               "rain_mm": 0.0
             },
@@ -2266,7 +2274,7 @@
               "temp_c": 17.4,
               "wind_kmh": 4.0,
               "wind_dir": "WNW",
-              "freeze_m": 4600.0,
+              "freeze_m": 3888.3,
               "visibility_m": 56060.0,
               "rain_mm": 0.0
             }
@@ -2280,8 +2288,12 @@
       "country": "Chile",
       "elevation_m": 3025,
       "snow_report": {
-        "scraped_at": "2026-12-22T15:56:41.833510+00:00",
-        "error": "403 Client Error: Forbidden for url: https://www.snow-forecast.com/resorts/Valle-Nevado/snow-report"
+        "upper_snow_cm": null,
+        "lower_snow_cm": null,
+        "last_7days_cm": null,
+        "last_24h_cm": null,
+        "resort_status": "Resort Closed",
+        "scraped_at": "2026-12-22T21:32:53.478651+00:00"
       },
       "forecast": [
         {
@@ -2301,7 +2313,7 @@
               "temp_c": 12.5,
               "wind_kmh": 4.1,
               "wind_dir": "SE",
-              "freeze_m": 4088.3,
+              "freeze_m": 4083.3,
               "visibility_m": 53363.3,
               "rain_mm": 0.1
             },
@@ -2310,7 +2322,7 @@
               "temp_c": 13.3,
               "wind_kmh": 10.6,
               "wind_dir": "WNW",
-              "freeze_m": 4078.3,
+              "freeze_m": 4058.3,
               "visibility_m": 32686.7,
               "rain_mm": 0.4
             },
@@ -2319,7 +2331,7 @@
               "temp_c": 9.9,
               "wind_kmh": 3.3,
               "wind_dir": "E",
-              "freeze_m": 3903.3,
+              "freeze_m": 3928.3,
               "visibility_m": 19366.7,
               "rain_mm": 1.7
             }
@@ -2343,7 +2355,7 @@
               "temp_c": 8.9,
               "wind_kmh": 4.5,
               "wind_dir": "E",
-              "freeze_m": 3708.3,
+              "freeze_m": 3711.7,
               "visibility_m": 17386.7,
               "rain_mm": 0.0
             },
@@ -2352,7 +2364,7 @@
               "temp_c": 10.0,
               "wind_kmh": 9.6,
               "wind_dir": "WSW",
-              "freeze_m": 3643.3,
+              "freeze_m": 3653.3,
               "visibility_m": 6670.0,
               "rain_mm": 0.0
             },
@@ -2361,7 +2373,7 @@
               "temp_c": 6.8,
               "wind_kmh": 5.5,
               "wind_dir": "SW",
-              "freeze_m": 3585.0,
+              "freeze_m": 3598.3,
               "visibility_m": 33753.3,
               "rain_mm": 0.0
             }
@@ -2385,7 +2397,7 @@
               "temp_c": 9.5,
               "wind_kmh": 3.7,
               "wind_dir": "ENE",
-              "freeze_m": 3940.0,
+              "freeze_m": 3941.7,
               "visibility_m": 43813.3,
               "rain_mm": 0.0
             },
@@ -2394,7 +2406,7 @@
               "temp_c": 13.6,
               "wind_kmh": 11.4,
               "wind_dir": "W",
-              "freeze_m": 4025.0,
+              "freeze_m": 4055.0,
               "visibility_m": 46100.0,
               "rain_mm": 0.0
             },
@@ -2403,7 +2415,7 @@
               "temp_c": 10.6,
               "wind_kmh": 4.0,
               "wind_dir": "W",
-              "freeze_m": 3945.0,
+              "freeze_m": 4036.7,
               "visibility_m": 44320.0,
               "rain_mm": 0.0
             }
@@ -2427,7 +2439,7 @@
               "temp_c": 8.0,
               "wind_kmh": 5.9,
               "wind_dir": "SE",
-              "freeze_m": 3681.7,
+              "freeze_m": 3768.3,
               "visibility_m": 40256.7,
               "rain_mm": 0.0
             },
@@ -2436,7 +2448,7 @@
               "temp_c": 5.7,
               "wind_kmh": 11.5,
               "wind_dir": "WSW",
-              "freeze_m": 3283.3,
+              "freeze_m": 3401.7,
               "visibility_m": 4336.7,
               "rain_mm": 7.7
             },
@@ -2445,7 +2457,7 @@
               "temp_c": 6.1,
               "wind_kmh": 4.8,
               "wind_dir": "E",
-              "freeze_m": 3555.0,
+              "freeze_m": 3428.3,
               "visibility_m": 35330.0,
               "rain_mm": 1.7
             }
@@ -2469,7 +2481,7 @@
               "temp_c": 12.2,
               "wind_kmh": 2.6,
               "wind_dir": "ENE",
-              "freeze_m": 4203.3,
+              "freeze_m": 4260.0,
               "visibility_m": 56600.0,
               "rain_mm": 0.0
             },
@@ -2478,7 +2490,7 @@
               "temp_c": 17.5,
               "wind_kmh": 8.8,
               "wind_dir": "WSW",
-              "freeze_m": 4390.0,
+              "freeze_m": 4386.7,
               "visibility_m": 54546.7,
               "rain_mm": 0.0
             },
@@ -2487,7 +2499,7 @@
               "temp_c": 13.6,
               "wind_kmh": 3.1,
               "wind_dir": "WSW",
-              "freeze_m": 4486.7,
+              "freeze_m": 4440.0,
               "visibility_m": 51500.0,
               "rain_mm": 0.0
             }
@@ -2511,7 +2523,7 @@
               "temp_c": 14.0,
               "wind_kmh": 2.7,
               "wind_dir": "W",
-              "freeze_m": 4286.7,
+              "freeze_m": 4441.7,
               "visibility_m": 50246.7,
               "rain_mm": 0.0
             },
@@ -2520,7 +2532,7 @@
               "temp_c": 16.8,
               "wind_kmh": 8.1,
               "wind_dir": "WSW",
-              "freeze_m": 4288.3,
+              "freeze_m": 4393.3,
               "visibility_m": 20913.3,
               "rain_mm": 0.8
             },
@@ -2529,7 +2541,7 @@
               "temp_c": 13.8,
               "wind_kmh": 2.6,
               "wind_dir": "SE",
-              "freeze_m": 4240.0,
+              "freeze_m": 4428.3,
               "visibility_m": 46640.0,
               "rain_mm": 0.1
             }
@@ -2553,7 +2565,7 @@
               "temp_c": 15.6,
               "wind_kmh": 1.6,
               "wind_dir": "E",
-              "freeze_m": 4163.3,
+              "freeze_m": 4568.3,
               "visibility_m": 52183.3,
               "rain_mm": 0.0
             },
@@ -2562,7 +2574,7 @@
               "temp_c": 17.9,
               "wind_kmh": 7.7,
               "wind_dir": "WSW",
-              "freeze_m": 4131.7,
+              "freeze_m": 4541.7,
               "visibility_m": 48430.0,
               "rain_mm": 0.0
             },
@@ -2571,7 +2583,7 @@
               "temp_c": 14.1,
               "wind_kmh": 2.1,
               "wind_dir": "ESE",
-              "freeze_m": 4221.7,
+              "freeze_m": 4590.0,
               "visibility_m": 37116.7,
               "rain_mm": 0.0
             }
@@ -2595,7 +2607,7 @@
               "temp_c": 14.9,
               "wind_kmh": 3.9,
               "wind_dir": "WSW",
-              "freeze_m": 4470.4,
+              "freeze_m": 4466.7,
               "visibility_m": 16956.7,
               "rain_mm": 0.2
             },
@@ -2604,7 +2616,7 @@
               "temp_c": 16.0,
               "wind_kmh": 9.0,
               "wind_dir": "W",
-              "freeze_m": 4551.7,
+              "freeze_m": 4328.3,
               "visibility_m": 10703.3,
               "rain_mm": 0.8
             },
@@ -2613,7 +2625,7 @@
               "temp_c": 13.5,
               "wind_kmh": 2.0,
               "wind_dir": "W",
-              "freeze_m": 4688.3,
+              "freeze_m": 4429.2,
               "visibility_m": 5313.3,
               "rain_mm": 0.8
             }
@@ -2637,7 +2649,7 @@
               "temp_c": 15.2,
               "wind_kmh": 1.7,
               "wind_dir": "SW",
-              "freeze_m": 4443.3,
+              "freeze_m": 4358.3,
               "visibility_m": 41136.7,
               "rain_mm": 0.0
             },
@@ -2646,7 +2658,7 @@
               "temp_c": 17.7,
               "wind_kmh": 7.6,
               "wind_dir": "W",
-              "freeze_m": 4238.3,
+              "freeze_m": 4268.3,
               "visibility_m": 29030.0,
               "rain_mm": 0.4
             },
@@ -2655,7 +2667,7 @@
               "temp_c": 15.0,
               "wind_kmh": 2.0,
               "wind_dir": "E",
-              "freeze_m": 4313.3,
+              "freeze_m": 4380.0,
               "visibility_m": 43190.0,
               "rain_mm": 0.8
             }
@@ -2679,7 +2691,7 @@
               "temp_c": 16.6,
               "wind_kmh": 2.3,
               "wind_dir": "W",
-              "freeze_m": 4495.0,
+              "freeze_m": 4530.0,
               "visibility_m": 17933.3,
               "rain_mm": 0.0
             },
@@ -2688,7 +2700,7 @@
               "temp_c": 18.3,
               "wind_kmh": 9.0,
               "wind_dir": "W",
-              "freeze_m": 4586.7,
+              "freeze_m": 4545.0,
               "visibility_m": 17840.0,
               "rain_mm": 0.0
             },
@@ -2697,7 +2709,7 @@
               "temp_c": 15.2,
               "wind_kmh": 2.2,
               "wind_dir": "E",
-              "freeze_m": 4588.3,
+              "freeze_m": 4518.3,
               "visibility_m": 36103.3,
               "rain_mm": 0.0
             }
@@ -2721,7 +2733,7 @@
               "temp_c": 16.4,
               "wind_kmh": 2.8,
               "wind_dir": "WSW",
-              "freeze_m": 4463.3,
+              "freeze_m": 4510.0,
               "visibility_m": 41473.3,
               "rain_mm": 0.0
             },
@@ -2730,7 +2742,7 @@
               "temp_c": 17.9,
               "wind_kmh": 7.1,
               "wind_dir": "WSW",
-              "freeze_m": 4313.3,
+              "freeze_m": 4440.0,
               "visibility_m": 20446.7,
               "rain_mm": 0.2
             },
@@ -2739,7 +2751,7 @@
               "temp_c": 15.0,
               "wind_kmh": 2.0,
               "wind_dir": "SW",
-              "freeze_m": 4415.0,
+              "freeze_m": 4376.7,
               "visibility_m": 30760.0,
               "rain_mm": 0.4
             }
@@ -2763,7 +2775,7 @@
               "temp_c": 15.5,
               "wind_kmh": 3.0,
               "wind_dir": "SW",
-              "freeze_m": 4416.7,
+              "freeze_m": 4211.7,
               "visibility_m": 38276.7,
               "rain_mm": 0.2
             },
@@ -2772,7 +2784,7 @@
               "temp_c": 16.8,
               "wind_kmh": 6.7,
               "wind_dir": "WSW",
-              "freeze_m": 4383.3,
+              "freeze_m": 4141.7,
               "visibility_m": 29330.0,
               "rain_mm": 1.0
             },
@@ -2781,7 +2793,7 @@
               "temp_c": 14.3,
               "wind_kmh": 2.1,
               "wind_dir": "SW",
-              "freeze_m": 4468.3,
+              "freeze_m": 4283.3,
               "visibility_m": 33410.0,
               "rain_mm": 1.2
             }
@@ -2805,7 +2817,7 @@
               "temp_c": 16.4,
               "wind_kmh": 2.4,
               "wind_dir": "WSW",
-              "freeze_m": 4506.7,
+              "freeze_m": 4441.7,
               "visibility_m": 43690.0,
               "rain_mm": 0.0
             },
@@ -2814,7 +2826,7 @@
               "temp_c": 18.9,
               "wind_kmh": 9.5,
               "wind_dir": "W",
-              "freeze_m": 4503.3,
+              "freeze_m": 4316.7,
               "visibility_m": 29383.3,
               "rain_mm": 0.0
             },
@@ -2823,7 +2835,7 @@
               "temp_c": 15.8,
               "wind_kmh": 2.8,
               "wind_dir": "S",
-              "freeze_m": 4625.0,
+              "freeze_m": 4308.3,
               "visibility_m": 35973.3,
               "rain_mm": 0.0
             }
@@ -2847,7 +2859,7 @@
               "temp_c": 17.9,
               "wind_kmh": 1.8,
               "wind_dir": "SSW",
-              "freeze_m": 4646.7,
+              "freeze_m": 4235.0,
               "visibility_m": 45430.0,
               "rain_mm": 0.0
             },
@@ -2856,7 +2868,7 @@
               "temp_c": 20.8,
               "wind_kmh": 10.4,
               "wind_dir": "WSW",
-              "freeze_m": 4595.0,
+              "freeze_m": 4143.3,
               "visibility_m": 51590.0,
               "rain_mm": 0.0
             },
@@ -2865,7 +2877,7 @@
               "temp_c": 16.7,
               "wind_kmh": 3.3,
               "wind_dir": "W",
-              "freeze_m": 4626.7,
+              "freeze_m": 4220.0,
               "visibility_m": 43213.3,
               "rain_mm": 0.0
             }
