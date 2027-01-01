@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:08:50.250161+00:00",
+  "generated_at": "2027-01-01T16:46:38.366647+00:00",
   "webcams": [
     {
       "name": "Punta Princesa",
@@ -43,15 +43,15 @@
         "last_7days_cm": null,
         "last_24h_cm": null,
         "resort_status": "Resort Closed",
-        "scraped_at": "2027-01-01T07:08:53.033384+00:00"
+        "scraped_at": "2027-01-01T16:46:40.799987+00:00"
       },
       "forecast": [
         {
           "date": "2027-01-01",
           "snow_cm": 0,
-          "temp_max": 17.2,
-          "temp_min": 5.6,
-          "wind_max_kmh": 12.8,
+          "temp_max": 16.8,
+          "temp_min": 5.4,
+          "wind_max_kmh": 12.3,
           "wind_dir": "ENE",
           "precip_mm": 0,
           "precip_prob": 0,
@@ -60,29 +60,29 @@
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 8.8,
+              "temp_c": 8.2,
               "wind_kmh": 8.8,
               "wind_dir": "ENE",
-              "freeze_m": 4043.3,
-              "visibility_m": 78363.3,
+              "freeze_m": 4035.0,
+              "visibility_m": 77383.3,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 15.5,
-              "wind_kmh": 11.5,
+              "temp_c": 15.1,
+              "wind_kmh": 10.7,
               "wind_dir": "NE",
-              "freeze_m": 4151.7,
-              "visibility_m": 81246.7,
+              "freeze_m": 4158.3,
+              "visibility_m": 81260.0,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 13.9,
-              "wind_kmh": 2.8,
-              "wind_dir": "NE",
-              "freeze_m": 4155.0,
-              "visibility_m": 80446.7,
+              "temp_c": 14.2,
+              "wind_kmh": 3.2,
+              "wind_dir": "SSE",
+              "freeze_m": 4073.3,
+              "visibility_m": 81386.7,
               "rain_mm": 0.0
             }
           },
@@ -92,39 +92,39 @@
           "date": "2027-01-02",
           "snow_cm": 0,
           "temp_max": 18.8,
-          "temp_min": 6.6,
-          "wind_max_kmh": 12.4,
+          "temp_min": 6.3,
+          "wind_max_kmh": 12.7,
           "wind_dir": "WSW",
           "precip_mm": 0,
-          "precip_prob": 4,
+          "precip_prob": 0,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 11.4,
-              "wind_kmh": 3.5,
-              "wind_dir": "SSE",
-              "freeze_m": 4111.7,
-              "visibility_m": 71393.3,
+              "temp_c": 11.1,
+              "wind_kmh": 3.2,
+              "wind_dir": "N",
+              "freeze_m": 3876.7,
+              "visibility_m": 71356.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 18.1,
+              "temp_c": 18.0,
               "wind_kmh": 8.7,
-              "wind_dir": "WSW",
-              "freeze_m": 4115.0,
-              "visibility_m": 69026.7,
+              "wind_dir": "NW",
+              "freeze_m": 3980.0,
+              "visibility_m": 79490.0,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
               "temp_c": 13.4,
-              "wind_kmh": 7.8,
+              "wind_kmh": 8.0,
               "wind_dir": "SW",
-              "freeze_m": 4073.3,
-              "visibility_m": 78063.3,
+              "freeze_m": 4053.3,
+              "visibility_m": 79003.3,
               "rain_mm": 0.0
             }
           },
@@ -133,82 +133,82 @@
         {
           "date": "2027-01-03",
           "snow_cm": 0,
-          "temp_max": 19.4,
-          "temp_min": 4.3,
-          "wind_max_kmh": 9.3,
+          "temp_max": 19.6,
+          "temp_min": 5.8,
+          "wind_max_kmh": 9.4,
           "wind_dir": "E",
-          "precip_mm": 0.2,
+          "precip_mm": 0,
           "precip_prob": 29,
-          "weathercode": 51,
-          "cumulative_snow_cm": 0,
-          "periods": {
-            "am": {
-              "snow_cm": 0.0,
-              "temp_c": 9.8,
-              "wind_kmh": 3.8,
-              "wind_dir": "S",
-              "freeze_m": 4025.0,
-              "visibility_m": 68976.7,
-              "rain_mm": 0.0
-            },
-            "pm": {
-              "snow_cm": 0.0,
-              "temp_c": 18.0,
-              "wind_kmh": 7.2,
-              "wind_dir": "NE",
-              "freeze_m": 4043.3,
-              "visibility_m": 81073.3,
-              "rain_mm": 0.0
-            },
-            "night": {
-              "snow_cm": 0.0,
-              "temp_c": 12.5,
-              "wind_kmh": 3.4,
-              "wind_dir": "N",
-              "freeze_m": 4091.7,
-              "visibility_m": 61023.3,
-              "rain_mm": 0.2
-            }
-          },
-          "condition": "Llovizna leve"
-        },
-        {
-          "date": "2027-01-04",
-          "snow_cm": 0,
-          "temp_max": 18.1,
-          "temp_min": 6.9,
-          "wind_max_kmh": 12.0,
-          "wind_dir": "NE",
-          "precip_mm": 0.3,
-          "precip_prob": 41,
-          "weathercode": 51,
+          "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
               "temp_c": 10.8,
-              "wind_kmh": 5.3,
-              "wind_dir": "ENE",
-              "freeze_m": 4066.7,
-              "visibility_m": 67846.7,
+              "wind_kmh": 4.0,
+              "wind_dir": "NE",
+              "freeze_m": 3960.0,
+              "visibility_m": 74156.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 16.8,
-              "wind_kmh": 9.5,
-              "wind_dir": "N",
-              "freeze_m": 4136.7,
-              "visibility_m": 57980.0,
-              "rain_mm": 0.2
+              "temp_c": 18.2,
+              "wind_kmh": 7.8,
+              "wind_dir": "NE",
+              "freeze_m": 4001.7,
+              "visibility_m": 81040.0,
+              "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 13.2,
-              "wind_kmh": 4.2,
+              "temp_c": 13.9,
+              "wind_kmh": 3.3,
               "wind_dir": "SW",
-              "freeze_m": 4201.7,
-              "visibility_m": 53693.3,
+              "freeze_m": 4033.3,
+              "visibility_m": 70333.3,
+              "rain_mm": 0.0
+            }
+          },
+          "condition": "Nublado"
+        },
+        {
+          "date": "2027-01-04",
+          "snow_cm": 0,
+          "temp_max": 17.2,
+          "temp_min": 6.3,
+          "wind_max_kmh": 13.5,
+          "wind_dir": "NE",
+          "precip_mm": 0.5,
+          "precip_prob": 33,
+          "weathercode": 51,
+          "cumulative_snow_cm": 0,
+          "periods": {
+            "am": {
+              "snow_cm": 0.0,
+              "temp_c": 10.2,
+              "wind_kmh": 6.3,
+              "wind_dir": "SE",
+              "freeze_m": 4046.7,
+              "visibility_m": 65630.0,
+              "rain_mm": 0.0
+            },
+            "pm": {
+              "snow_cm": 0.0,
+              "temp_c": 16.3,
+              "wind_kmh": 10.8,
+              "wind_dir": "N",
+              "freeze_m": 4173.3,
+              "visibility_m": 36920.0,
+              "rain_mm": 0.4
+            },
+            "night": {
+              "snow_cm": 0.0,
+              "temp_c": 13.7,
+              "wind_kmh": 4.0,
+              "wind_dir": "NW",
+              "freeze_m": 4160.0,
+              "visibility_m": 74270.0,
               "rain_mm": 0.1
             }
           },
@@ -217,86 +217,86 @@
         {
           "date": "2027-01-05",
           "snow_cm": 0,
-          "temp_max": 18.0,
-          "temp_min": 5.9,
-          "wind_max_kmh": 12.6,
-          "wind_dir": "WNW",
-          "precip_mm": 0.3,
-          "precip_prob": 33,
-          "weathercode": 51,
+          "temp_max": 17.8,
+          "temp_min": 5.8,
+          "wind_max_kmh": 11.6,
+          "wind_dir": "NW",
+          "precip_mm": 0,
+          "precip_prob": 61,
+          "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 11.0,
-              "wind_kmh": 3.4,
-              "wind_dir": "SW",
-              "freeze_m": 4113.3,
-              "visibility_m": 67963.3,
+              "temp_c": 10.9,
+              "wind_kmh": 3.0,
+              "wind_dir": "NE",
+              "freeze_m": 4033.3,
+              "visibility_m": 22030.0,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 17.3,
-              "wind_kmh": 10.8,
+              "temp_c": 16.9,
+              "wind_kmh": 10.4,
               "wind_dir": "NW",
-              "freeze_m": 4003.3,
-              "visibility_m": 80830.0,
-              "rain_mm": 0.2
+              "freeze_m": 3903.3,
+              "visibility_m": 68110.0,
+              "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 12.0,
+              "temp_c": 11.8,
               "wind_kmh": 6.1,
-              "wind_dir": "W",
-              "freeze_m": 3933.3,
-              "visibility_m": 62450.0,
-              "rain_mm": 0.1
+              "wind_dir": "SW",
+              "freeze_m": 3930.0,
+              "visibility_m": 47996.7,
+              "rain_mm": 0.0
             }
           },
-          "condition": "Llovizna leve"
+          "condition": "Nublado"
         },
         {
           "date": "2027-01-06",
           "snow_cm": 0,
           "temp_max": 9.0,
-          "temp_min": 2.1,
-          "wind_max_kmh": 15.4,
-          "wind_dir": "WSW",
-          "precip_mm": 4.5,
-          "precip_prob": 79,
-          "weathercode": 53,
+          "temp_min": 2.5,
+          "wind_max_kmh": 15.3,
+          "wind_dir": "W",
+          "precip_mm": 3.3,
+          "precip_prob": 71,
+          "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 5.5,
-              "wind_kmh": 7.0,
+              "temp_c": 6.0,
+              "wind_kmh": 5.8,
               "wind_dir": "WSW",
-              "freeze_m": 3085.0,
-              "visibility_m": 12413.3,
-              "rain_mm": 0.9
+              "freeze_m": 3118.3,
+              "visibility_m": 9326.7,
+              "rain_mm": 1.4
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 6.8,
-              "wind_kmh": 12.0,
-              "wind_dir": "W",
-              "freeze_m": 3101.7,
-              "visibility_m": 14690.0,
-              "rain_mm": 2.9
+              "temp_c": 8.1,
+              "wind_kmh": 14.4,
+              "wind_dir": "WNW",
+              "freeze_m": 2995.0,
+              "visibility_m": 10070.0,
+              "rain_mm": 0.9
             },
             "night": {
               "snow_cm": 0.0,
               "temp_c": 5.2,
-              "wind_kmh": 11.7,
+              "wind_kmh": 9.7,
               "wind_dir": "W",
-              "freeze_m": 3021.7,
-              "visibility_m": 18646.7,
+              "freeze_m": 3433.3,
+              "visibility_m": 27233.3,
               "rain_mm": 0.4
             }
           },
-          "condition": "Llovizna"
+          "condition": "Llovizna leve"
         },
         {
           "date": "2027-01-07",
@@ -306,7 +306,7 @@
           "wind_max_kmh": 16.6,
           "wind_dir": "SW",
           "precip_mm": 0.6,
-          "precip_prob": 47,
+          "precip_prob": 48,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -315,7 +315,7 @@
               "temp_c": 3.2,
               "wind_kmh": 10.2,
               "wind_dir": "SW",
-              "freeze_m": 2455.0,
+              "freeze_m": 3181.7,
               "visibility_m": 24920.0,
               "rain_mm": 0.2
             },
@@ -324,7 +324,7 @@
               "temp_c": 8.0,
               "wind_kmh": 15.6,
               "wind_dir": "SW",
-              "freeze_m": 2490.0,
+              "freeze_m": 2818.3,
               "visibility_m": 19680.0,
               "rain_mm": 0.4
             },
@@ -333,7 +333,7 @@
               "temp_c": 4.9,
               "wind_kmh": 10.6,
               "wind_dir": "SW",
-              "freeze_m": 2550.4,
+              "freeze_m": 2396.7,
               "visibility_m": 55123.3,
               "rain_mm": 0.0
             }
@@ -348,7 +348,7 @@
           "wind_max_kmh": 8.4,
           "wind_dir": "ENE",
           "precip_mm": 0,
-          "precip_prob": 17,
+          "precip_prob": 27,
           "weathercode": 0,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -357,7 +357,7 @@
               "temp_c": 5.7,
               "wind_kmh": 4.5,
               "wind_dir": "E",
-              "freeze_m": 3165.0,
+              "freeze_m": 3051.2,
               "visibility_m": 26633.3,
               "rain_mm": 0.0
             },
@@ -366,7 +366,7 @@
               "temp_c": 12.9,
               "wind_kmh": 7.6,
               "wind_dir": "NE",
-              "freeze_m": 3326.7,
+              "freeze_m": 3431.7,
               "visibility_m": 68600.0,
               "rain_mm": 0.0
             },
@@ -375,7 +375,7 @@
               "temp_c": 11.7,
               "wind_kmh": 1.4,
               "wind_dir": "SSE",
-              "freeze_m": 3520.0,
+              "freeze_m": 3508.3,
               "visibility_m": 79646.7,
               "rain_mm": 0.0
             }
@@ -390,7 +390,7 @@
           "wind_max_kmh": 6.5,
           "wind_dir": "W",
           "precip_mm": 0,
-          "precip_prob": 13,
+          "precip_prob": 23,
           "weathercode": 1,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -399,7 +399,7 @@
               "temp_c": 10.0,
               "wind_kmh": 4.2,
               "wind_dir": "ENE",
-              "freeze_m": 3803.3,
+              "freeze_m": 3736.7,
               "visibility_m": 75513.3,
               "rain_mm": 0.0
             },
@@ -408,7 +408,7 @@
               "temp_c": 15.8,
               "wind_kmh": 5.0,
               "wind_dir": "WNW",
-              "freeze_m": 3706.7,
+              "freeze_m": 3798.3,
               "visibility_m": 78403.3,
               "rain_mm": 0.0
             },
@@ -417,7 +417,7 @@
               "temp_c": 10.7,
               "wind_kmh": 5.4,
               "wind_dir": "SW",
-              "freeze_m": 3756.7,
+              "freeze_m": 3716.7,
               "visibility_m": 75240.0,
               "rain_mm": 0.0
             }
@@ -432,7 +432,7 @@
           "wind_max_kmh": 12.9,
           "wind_dir": "SW",
           "precip_mm": 0,
-          "precip_prob": 15,
+          "precip_prob": 20,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -441,7 +441,7 @@
               "temp_c": 8.3,
               "wind_kmh": 6.2,
               "wind_dir": "SW",
-              "freeze_m": 3868.3,
+              "freeze_m": 3751.7,
               "visibility_m": 78843.3,
               "rain_mm": 0.0
             },
@@ -450,7 +450,7 @@
               "temp_c": 14.7,
               "wind_kmh": 11.8,
               "wind_dir": "SW",
-              "freeze_m": 3838.3,
+              "freeze_m": 3781.7,
               "visibility_m": 78910.0,
               "rain_mm": 0.0
             },
@@ -459,7 +459,7 @@
               "temp_c": 9.3,
               "wind_kmh": 8.0,
               "wind_dir": "SW",
-              "freeze_m": 4070.0,
+              "freeze_m": 4031.7,
               "visibility_m": 71580.0,
               "rain_mm": 0.0
             }
@@ -474,7 +474,7 @@
           "wind_max_kmh": 8.1,
           "wind_dir": "WSW",
           "precip_mm": 0,
-          "precip_prob": 8,
+          "precip_prob": 12,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -483,7 +483,7 @@
               "temp_c": 9.2,
               "wind_kmh": 1.7,
               "wind_dir": "SSE",
-              "freeze_m": 3896.7,
+              "freeze_m": 3886.7,
               "visibility_m": 72910.0,
               "rain_mm": 0.0
             },
@@ -492,7 +492,7 @@
               "temp_c": 16.3,
               "wind_kmh": 6.9,
               "wind_dir": "WNW",
-              "freeze_m": 3871.7,
+              "freeze_m": 3846.7,
               "visibility_m": 77743.3,
               "rain_mm": 0.0
             },
@@ -501,7 +501,7 @@
               "temp_c": 11.6,
               "wind_kmh": 5.4,
               "wind_dir": "SW",
-              "freeze_m": 3870.0,
+              "freeze_m": 3933.3,
               "visibility_m": 64080.0,
               "rain_mm": 0.0
             }
@@ -516,7 +516,7 @@
           "wind_max_kmh": 12.6,
           "wind_dir": "SW",
           "precip_mm": 0,
-          "precip_prob": 11,
+          "precip_prob": 6,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -525,7 +525,7 @@
               "temp_c": 9.6,
               "wind_kmh": 5.1,
               "wind_dir": "SSW",
-              "freeze_m": 3451.7,
+              "freeze_m": 3950.0,
               "visibility_m": 66933.3,
               "rain_mm": 0.0
             },
@@ -534,7 +534,7 @@
               "temp_c": 14.7,
               "wind_kmh": 11.3,
               "wind_dir": "WSW",
-              "freeze_m": 3276.7,
+              "freeze_m": 3785.0,
               "visibility_m": 78936.7,
               "rain_mm": 0.0
             },
@@ -543,7 +543,7 @@
               "temp_c": 9.1,
               "wind_kmh": 9.9,
               "wind_dir": "SW",
-              "freeze_m": 3500.0,
+              "freeze_m": 3743.3,
               "visibility_m": 71473.3,
               "rain_mm": 0.0
             }
@@ -558,7 +558,7 @@
           "wind_max_kmh": 18.6,
           "wind_dir": "WSW",
           "precip_mm": 0,
-          "precip_prob": 12,
+          "precip_prob": 18,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -567,7 +567,7 @@
               "temp_c": 5.2,
               "wind_kmh": 7.7,
               "wind_dir": "SW",
-              "freeze_m": 3793.3,
+              "freeze_m": 2796.7,
               "visibility_m": 31636.7,
               "rain_mm": 0.0
             },
@@ -576,7 +576,7 @@
               "temp_c": 9.0,
               "wind_kmh": 16.2,
               "wind_dir": "WSW",
-              "freeze_m": 3730.0,
+              "freeze_m": 2875.0,
               "visibility_m": 64720.0,
               "rain_mm": 0.0
             },
@@ -585,7 +585,7 @@
               "temp_c": 3.7,
               "wind_kmh": 17.8,
               "wind_dir": "WSW",
-              "freeze_m": 3841.7,
+              "freeze_m": 2848.3,
               "visibility_m": 64630.0,
               "rain_mm": 0.0
             }
@@ -600,7 +600,7 @@
           "wind_max_kmh": 14.8,
           "wind_dir": "SW",
           "precip_mm": 0,
-          "precip_prob": 26,
+          "precip_prob": 31,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -609,7 +609,7 @@
               "temp_c": 1.8,
               "wind_kmh": 12.0,
               "wind_dir": "SW",
-              "freeze_m": 3783.3,
+              "freeze_m": 2308.3,
               "visibility_m": 38716.7,
               "rain_mm": 0.0
             },
@@ -618,7 +618,7 @@
               "temp_c": 8.2,
               "wind_kmh": 12.4,
               "wind_dir": "SW",
-              "freeze_m": 3740.0,
+              "freeze_m": 2691.7,
               "visibility_m": 67283.3,
               "rain_mm": 0.0
             },
@@ -627,7 +627,7 @@
               "temp_c": 5.5,
               "wind_kmh": 10.1,
               "wind_dir": "SW",
-              "freeze_m": 3868.3,
+              "freeze_m": 3408.3,
               "visibility_m": 66726.7,
               "rain_mm": 0.0
             }
@@ -1448,46 +1448,46 @@
         "last_7days_cm": null,
         "last_24h_cm": null,
         "resort_status": "Resort Closed",
-        "scraped_at": "2027-01-01T07:08:57.465820+00:00"
+        "scraped_at": "2027-01-01T16:46:46.003404+00:00"
       },
       "forecast": [
         {
           "date": "2027-01-01",
           "snow_cm": 0,
           "temp_max": 21.9,
-          "temp_min": 8.4,
-          "wind_max_kmh": 11.0,
+          "temp_min": 8.2,
+          "wind_max_kmh": 11.4,
           "wind_dir": "ENE",
           "precip_mm": 0,
-          "precip_prob": 32,
+          "precip_prob": 25,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 13.4,
-              "wind_kmh": 7.2,
-              "wind_dir": "ESE",
-              "freeze_m": 4441.7,
-              "visibility_m": 60653.3,
+              "temp_c": 13.0,
+              "wind_kmh": 6.9,
+              "wind_dir": "E",
+              "freeze_m": 4413.3,
+              "visibility_m": 60643.3,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 21.2,
-              "wind_kmh": 7.6,
-              "wind_dir": "ENE",
-              "freeze_m": 4435.0,
-              "visibility_m": 44270.0,
+              "temp_c": 21.1,
+              "wind_kmh": 7.1,
+              "wind_dir": "E",
+              "freeze_m": 4400.0,
+              "visibility_m": 58793.3,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 17.1,
-              "wind_kmh": 7.6,
-              "wind_dir": "E",
-              "freeze_m": 4406.7,
-              "visibility_m": 53860.0,
+              "temp_c": 17.3,
+              "wind_kmh": 7.4,
+              "wind_dir": "ENE",
+              "freeze_m": 4396.7,
+              "visibility_m": 57420.0,
               "rain_mm": 0.0
             }
           },
@@ -1496,40 +1496,40 @@
         {
           "date": "2027-01-02",
           "snow_cm": 0,
-          "temp_max": 20.6,
-          "temp_min": 5.0,
-          "wind_max_kmh": 13.6,
-          "wind_dir": "WNW",
-          "precip_mm": 0.2,
-          "precip_prob": 2,
+          "temp_max": 20.7,
+          "temp_min": 5.6,
+          "wind_max_kmh": 12.3,
+          "wind_dir": "NW",
+          "precip_mm": 0.1,
+          "precip_prob": 18,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 10.2,
-              "wind_kmh": 4.2,
-              "wind_dir": "ESE",
-              "freeze_m": 4388.3,
-              "visibility_m": 436.7,
+              "temp_c": 10.6,
+              "wind_kmh": 4.0,
+              "wind_dir": "E",
+              "freeze_m": 4356.7,
+              "visibility_m": 490.0,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 19.8,
-              "wind_kmh": 11.2,
+              "temp_c": 19.9,
+              "wind_kmh": 10.4,
               "wind_dir": "WNW",
-              "freeze_m": 4430.0,
-              "visibility_m": 10090.0,
-              "rain_mm": 0.2
+              "freeze_m": 4435.0,
+              "visibility_m": 8076.7,
+              "rain_mm": 0.1
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 15.5,
-              "wind_kmh": 4.7,
+              "temp_c": 15.9,
+              "wind_kmh": 4.1,
               "wind_dir": "SW",
-              "freeze_m": 4370.0,
-              "visibility_m": 8066.7,
+              "freeze_m": 4406.7,
+              "visibility_m": 6943.3,
               "rain_mm": 0.0
             }
           },
@@ -1538,52 +1538,52 @@
         {
           "date": "2027-01-03",
           "snow_cm": 0,
-          "temp_max": 20.3,
-          "temp_min": 7.8,
-          "wind_max_kmh": 15.5,
-          "wind_dir": "NW",
-          "precip_mm": 0,
-          "precip_prob": 14,
-          "weathercode": 2,
+          "temp_max": 20.6,
+          "temp_min": 8.1,
+          "wind_max_kmh": 15.1,
+          "wind_dir": "WNW",
+          "precip_mm": 0.2,
+          "precip_prob": 20,
+          "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 12.5,
-              "wind_kmh": 3.1,
-              "wind_dir": "E",
-              "freeze_m": 4193.3,
-              "visibility_m": 44126.7,
+              "temp_c": 12.8,
+              "wind_kmh": 3.2,
+              "wind_dir": "WNW",
+              "freeze_m": 4196.7,
+              "visibility_m": 37860.0,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 19.7,
-              "wind_kmh": 12.0,
+              "temp_c": 19.9,
+              "wind_kmh": 12.4,
               "wind_dir": "WNW",
-              "freeze_m": 4310.0,
-              "visibility_m": 19636.7,
+              "freeze_m": 4293.3,
+              "visibility_m": 33653.3,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 15.6,
-              "wind_kmh": 4.4,
-              "wind_dir": "SSW",
-              "freeze_m": 4240.0,
-              "visibility_m": 60616.7,
-              "rain_mm": 0.0
+              "temp_c": 15.5,
+              "wind_kmh": 5.8,
+              "wind_dir": "W",
+              "freeze_m": 4235.0,
+              "visibility_m": 56153.3,
+              "rain_mm": 0.2
             }
           },
-          "condition": "Parcialmente nublado"
+          "condition": "Llovizna leve"
         },
         {
           "date": "2027-01-04",
           "snow_cm": 0,
-          "temp_max": 22.1,
-          "temp_min": 5.3,
-          "wind_max_kmh": 13.4,
-          "wind_dir": "NW",
+          "temp_max": 21.9,
+          "temp_min": 2.3,
+          "wind_max_kmh": 14.1,
+          "wind_dir": "NNW",
           "precip_mm": 0,
           "precip_prob": 4,
           "weathercode": 45,
@@ -1591,29 +1591,29 @@
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 11.0,
-              "wind_kmh": 4.0,
+              "temp_c": 9.1,
+              "wind_kmh": 3.9,
               "wind_dir": "E",
-              "freeze_m": 4353.3,
-              "visibility_m": 18846.7,
+              "freeze_m": 4348.3,
+              "visibility_m": 603.3,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 21.4,
-              "wind_kmh": 10.2,
+              "temp_c": 21.1,
+              "wind_kmh": 9.5,
               "wind_dir": "WNW",
-              "freeze_m": 4405.0,
-              "visibility_m": 15250.0,
+              "freeze_m": 4448.3,
+              "visibility_m": 32776.7,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 16.6,
-              "wind_kmh": 4.8,
+              "temp_c": 16.5,
+              "wind_kmh": 4.7,
               "wind_dir": "WNW",
-              "freeze_m": 4285.0,
-              "visibility_m": 60166.7,
+              "freeze_m": 4298.3,
+              "visibility_m": 55303.3,
               "rain_mm": 0.0
             }
           },
@@ -1622,83 +1622,83 @@
         {
           "date": "2027-01-05",
           "snow_cm": 0,
-          "temp_max": 20.6,
-          "temp_min": 8.4,
-          "wind_max_kmh": 12.6,
-          "wind_dir": "WNW",
+          "temp_max": 20.7,
+          "temp_min": 7.6,
+          "wind_max_kmh": 12.9,
+          "wind_dir": "NW",
           "precip_mm": 0,
           "precip_prob": 2,
-          "weathercode": 1,
+          "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 13.6,
-              "wind_kmh": 3.4,
+              "temp_c": 13.1,
+              "wind_kmh": 3.6,
               "wind_dir": "E",
-              "freeze_m": 4238.3,
-              "visibility_m": 24600.0,
+              "freeze_m": 4246.7,
+              "visibility_m": 41006.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 19.8,
-              "wind_kmh": 10.7,
+              "temp_c": 20.0,
+              "wind_kmh": 10.6,
               "wind_dir": "WNW",
-              "freeze_m": 4190.0,
-              "visibility_m": 50970.0,
+              "freeze_m": 4278.3,
+              "visibility_m": 58146.7,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 14.9,
-              "wind_kmh": 4.7,
-              "wind_dir": "WNW",
-              "freeze_m": 3880.0,
-              "visibility_m": 43206.7,
+              "temp_c": 15.0,
+              "wind_kmh": 3.0,
+              "wind_dir": "W",
+              "freeze_m": 3980.0,
+              "visibility_m": 48443.3,
               "rain_mm": 0.0
             }
           },
-          "condition": "Mayormente despejado"
+          "condition": "Nublado"
         },
         {
           "date": "2027-01-06",
           "snow_cm": 0,
-          "temp_max": 18.0,
-          "temp_min": 5.2,
-          "wind_max_kmh": 16.9,
-          "wind_dir": "W",
-          "precip_mm": 0.3,
-          "precip_prob": 18,
+          "temp_max": 18.4,
+          "temp_min": 6.7,
+          "wind_max_kmh": 17.1,
+          "wind_dir": "WNW",
+          "precip_mm": 0.6,
+          "precip_prob": 12,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 9.6,
-              "wind_kmh": 5.1,
-              "wind_dir": "S",
-              "freeze_m": 3910.0,
-              "visibility_m": 25650.0,
+              "temp_c": 10.2,
+              "wind_kmh": 4.1,
+              "wind_dir": "SSE",
+              "freeze_m": 3905.0,
+              "visibility_m": 43530.0,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 17.2,
-              "wind_kmh": 15.4,
+              "temp_c": 17.6,
+              "wind_kmh": 15.1,
               "wind_dir": "WNW",
-              "freeze_m": 4116.7,
-              "visibility_m": 18003.3,
+              "freeze_m": 4058.3,
+              "visibility_m": 8346.7,
               "rain_mm": 0.0
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 12.1,
-              "wind_kmh": 8.4,
+              "temp_c": 12.2,
+              "wind_kmh": 6.1,
               "wind_dir": "W",
-              "freeze_m": 4006.7,
-              "visibility_m": 22140.0,
-              "rain_mm": 0.3
+              "freeze_m": 3985.0,
+              "visibility_m": 14780.0,
+              "rain_mm": 0.6
             }
           },
           "condition": "Llovizna leve"
@@ -1711,8 +1711,8 @@
           "wind_max_kmh": 13.2,
           "wind_dir": "W",
           "precip_mm": 0,
-          "precip_prob": 10,
-          "weathercode": 1,
+          "precip_prob": 4,
+          "weathercode": 45,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
@@ -1720,7 +1720,7 @@
               "temp_c": 9.6,
               "wind_kmh": 3.3,
               "wind_dir": "SSE",
-              "freeze_m": 4028.3,
+              "freeze_m": 3955.0,
               "visibility_m": 52783.3,
               "rain_mm": 0.0
             },
@@ -1729,7 +1729,7 @@
               "temp_c": 16.9,
               "wind_kmh": 11.1,
               "wind_dir": "WNW",
-              "freeze_m": 4145.0,
+              "freeze_m": 3985.0,
               "visibility_m": 20390.0,
               "rain_mm": 0.0
             },
@@ -1738,12 +1738,12 @@
               "temp_c": 13.7,
               "wind_kmh": 4.9,
               "wind_dir": "W",
-              "freeze_m": 3860.0,
+              "freeze_m": 3761.7,
               "visibility_m": 44130.0,
               "rain_mm": 0.0
             }
           },
-          "condition": "Mayormente despejado"
+          "condition": "Niebla"
         },
         {
           "date": "2027-01-08",
@@ -1753,7 +1753,7 @@
           "wind_max_kmh": 9.2,
           "wind_dir": "E",
           "precip_mm": 0,
-          "precip_prob": 11,
+          "precip_prob": 14,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1762,7 +1762,7 @@
               "temp_c": 11.0,
               "wind_kmh": 7.4,
               "wind_dir": "E",
-              "freeze_m": 3556.7,
+              "freeze_m": 3540.4,
               "visibility_m": 15196.7,
               "rain_mm": 0.0
             },
@@ -1771,7 +1771,7 @@
               "temp_c": 17.8,
               "wind_kmh": 8.8,
               "wind_dir": "E",
-              "freeze_m": 3906.7,
+              "freeze_m": 3716.7,
               "visibility_m": 47920.0,
               "rain_mm": 0.0
             },
@@ -1780,7 +1780,7 @@
               "temp_c": 15.2,
               "wind_kmh": 9.0,
               "wind_dir": "E",
-              "freeze_m": 3778.3,
+              "freeze_m": 3691.7,
               "visibility_m": 40160.0,
               "rain_mm": 0.0
             }
@@ -1795,7 +1795,7 @@
           "wind_max_kmh": 17.1,
           "wind_dir": "WNW",
           "precip_mm": 0,
-          "precip_prob": 18,
+          "precip_prob": 26,
           "weathercode": 45,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1804,7 +1804,7 @@
               "temp_c": 12.6,
               "wind_kmh": 4.8,
               "wind_dir": "E",
-              "freeze_m": 3421.7,
+              "freeze_m": 3486.7,
               "visibility_m": 9266.7,
               "rain_mm": 0.0
             },
@@ -1813,7 +1813,7 @@
               "temp_c": 20.1,
               "wind_kmh": 14.0,
               "wind_dir": "WNW",
-              "freeze_m": 3850.0,
+              "freeze_m": 3900.0,
               "visibility_m": 9086.7,
               "rain_mm": 0.0
             },
@@ -1822,7 +1822,7 @@
               "temp_c": 15.1,
               "wind_kmh": 8.3,
               "wind_dir": "WSW",
-              "freeze_m": 4025.0,
+              "freeze_m": 4121.7,
               "visibility_m": 44746.7,
               "rain_mm": 0.0
             }
@@ -1837,7 +1837,7 @@
           "wind_max_kmh": 13.8,
           "wind_dir": "WNW",
           "precip_mm": 0,
-          "precip_prob": 10,
+          "precip_prob": 12,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1846,7 +1846,7 @@
               "temp_c": 13.1,
               "wind_kmh": 3.1,
               "wind_dir": "E",
-              "freeze_m": 4088.3,
+              "freeze_m": 4071.7,
               "visibility_m": 52413.3,
               "rain_mm": 0.0
             },
@@ -1855,7 +1855,7 @@
               "temp_c": 21.2,
               "wind_kmh": 11.3,
               "wind_dir": "WNW",
-              "freeze_m": 4240.0,
+              "freeze_m": 4233.3,
               "visibility_m": 18560.0,
               "rain_mm": 0.0
             },
@@ -1864,7 +1864,7 @@
               "temp_c": 17.3,
               "wind_kmh": 5.2,
               "wind_dir": "W",
-              "freeze_m": 4131.7,
+              "freeze_m": 4115.0,
               "visibility_m": 21673.3,
               "rain_mm": 0.0
             }
@@ -1879,7 +1879,7 @@
           "wind_max_kmh": 13.8,
           "wind_dir": "WNW",
           "precip_mm": 0,
-          "precip_prob": 8,
+          "precip_prob": 6,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1888,7 +1888,7 @@
               "temp_c": 15.0,
               "wind_kmh": 3.0,
               "wind_dir": "E",
-              "freeze_m": 4248.3,
+              "freeze_m": 4165.0,
               "visibility_m": 58840.0,
               "rain_mm": 0.0
             },
@@ -1897,7 +1897,7 @@
               "temp_c": 21.7,
               "wind_kmh": 11.5,
               "wind_dir": "WNW",
-              "freeze_m": 4268.3,
+              "freeze_m": 4345.0,
               "visibility_m": 59810.0,
               "rain_mm": 0.0
             },
@@ -1906,7 +1906,7 @@
               "temp_c": 17.4,
               "wind_kmh": 4.6,
               "wind_dir": "W",
-              "freeze_m": 4306.7,
+              "freeze_m": 4348.3,
               "visibility_m": 54076.7,
               "rain_mm": 0.0
             }
@@ -1921,7 +1921,7 @@
           "wind_max_kmh": 15.1,
           "wind_dir": "WNW",
           "precip_mm": 0,
-          "precip_prob": 4,
+          "precip_prob": 10,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1930,7 +1930,7 @@
               "temp_c": 14.7,
               "wind_kmh": 2.6,
               "wind_dir": "E",
-              "freeze_m": 4298.3,
+              "freeze_m": 4365.0,
               "visibility_m": 58613.3,
               "rain_mm": 0.0
             },
@@ -1939,7 +1939,7 @@
               "temp_c": 21.3,
               "wind_kmh": 12.7,
               "wind_dir": "WNW",
-              "freeze_m": 4451.7,
+              "freeze_m": 4515.0,
               "visibility_m": 59366.7,
               "rain_mm": 0.0
             },
@@ -1948,7 +1948,7 @@
               "temp_c": 16.8,
               "wind_kmh": 5.9,
               "wind_dir": "W",
-              "freeze_m": 4561.7,
+              "freeze_m": 4456.7,
               "visibility_m": 51773.3,
               "rain_mm": 0.0
             }
@@ -1963,7 +1963,7 @@
           "wind_max_kmh": 18.2,
           "wind_dir": "W",
           "precip_mm": 0,
-          "precip_prob": 22,
+          "precip_prob": 18,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -1972,7 +1972,7 @@
               "temp_c": 12.7,
               "wind_kmh": 3.7,
               "wind_dir": "SE",
-              "freeze_m": 4556.7,
+              "freeze_m": 4426.7,
               "visibility_m": 53893.3,
               "rain_mm": 0.0
             },
@@ -1981,7 +1981,7 @@
               "temp_c": 16.7,
               "wind_kmh": 15.5,
               "wind_dir": "WNW",
-              "freeze_m": 4568.3,
+              "freeze_m": 4388.3,
               "visibility_m": 24856.7,
               "rain_mm": 0.0
             },
@@ -1990,7 +1990,7 @@
               "temp_c": 12.1,
               "wind_kmh": 9.6,
               "wind_dir": "WSW",
-              "freeze_m": 4608.3,
+              "freeze_m": 4280.0,
               "visibility_m": 25516.7,
               "rain_mm": 0.0
             }
@@ -2005,7 +2005,7 @@
           "wind_max_kmh": 16.9,
           "wind_dir": "W",
           "precip_mm": 0.6,
-          "precip_prob": 28,
+          "precip_prob": 37,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2014,7 +2014,7 @@
               "temp_c": 11.3,
               "wind_kmh": 3.9,
               "wind_dir": "S",
-              "freeze_m": 4391.7,
+              "freeze_m": 4225.0,
               "visibility_m": 42646.7,
               "rain_mm": 0.2
             },
@@ -2023,7 +2023,7 @@
               "temp_c": 18.3,
               "wind_kmh": 14.5,
               "wind_dir": "WNW",
-              "freeze_m": 4423.3,
+              "freeze_m": 4235.0,
               "visibility_m": 23503.3,
               "rain_mm": 0.4
             },
@@ -2032,7 +2032,7 @@
               "temp_c": 15.0,
               "wind_kmh": 8.5,
               "wind_dir": "W",
-              "freeze_m": 4458.3,
+              "freeze_m": 4198.3,
               "visibility_m": 45640.0,
               "rain_mm": 0.0
             }
@@ -2051,18 +2051,18 @@
         "last_7days_cm": null,
         "last_24h_cm": null,
         "resort_status": "Resort Closed",
-        "scraped_at": "2027-01-01T07:10:03.764401+00:00"
+        "scraped_at": "2027-01-01T16:47:51.345744+00:00"
       },
       "forecast": [
         {
           "date": "2027-01-01",
           "snow_cm": 0,
-          "temp_max": 19.5,
-          "temp_min": 13.4,
-          "wind_max_kmh": 8.7,
+          "temp_max": 19.8,
+          "temp_min": 12.0,
+          "wind_max_kmh": 9.0,
           "wind_dir": "WSW",
           "precip_mm": 0.5,
-          "precip_prob": 80,
+          "precip_prob": 87,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2070,28 +2070,28 @@
               "snow_cm": 0.0,
               "temp_c": 16.9,
               "wind_kmh": 3.3,
-              "wind_dir": "WSW",
-              "freeze_m": 4600.0,
-              "visibility_m": 53813.3,
+              "wind_dir": "NE",
+              "freeze_m": 4580.0,
+              "visibility_m": 53806.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
               "temp_c": 18.6,
-              "wind_kmh": 7.5,
+              "wind_kmh": 8.0,
               "wind_dir": "W",
-              "freeze_m": 4608.3,
-              "visibility_m": 29223.3,
-              "rain_mm": 0.5
+              "freeze_m": 4590.0,
+              "visibility_m": 29126.7,
+              "rain_mm": 0.4
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 16.2,
-              "wind_kmh": 3.1,
+              "temp_c": 16.1,
+              "wind_kmh": 3.4,
               "wind_dir": "SW",
-              "freeze_m": 4683.3,
-              "visibility_m": 39836.7,
-              "rain_mm": 0.0
+              "freeze_m": 4693.3,
+              "visibility_m": 42596.7,
+              "rain_mm": 0.1
             }
           },
           "condition": "Llovizna leve"
@@ -2099,82 +2099,82 @@
         {
           "date": "2027-01-02",
           "snow_cm": 0,
-          "temp_max": 18.1,
-          "temp_min": 13.6,
-          "wind_max_kmh": 8.5,
+          "temp_max": 18.0,
+          "temp_min": 13.7,
+          "wind_max_kmh": 8.3,
           "wind_dir": "WSW",
-          "precip_mm": 1.5,
+          "precip_mm": 2.2,
           "precip_prob": 100,
-          "weathercode": 95,
+          "weathercode": 96,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 16.2,
-              "wind_kmh": 3.3,
+              "temp_c": 16.3,
+              "wind_kmh": 3.2,
               "wind_dir": "NE",
-              "freeze_m": 4520.0,
-              "visibility_m": 44323.3,
+              "freeze_m": 4508.3,
+              "visibility_m": 45020.0,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 16.9,
-              "wind_kmh": 6.6,
-              "wind_dir": "WSW",
-              "freeze_m": 4463.3,
-              "visibility_m": 9813.3,
-              "rain_mm": 1.1
+              "temp_c": 17.2,
+              "wind_kmh": 6.7,
+              "wind_dir": "W",
+              "freeze_m": 4505.0,
+              "visibility_m": 10786.7,
+              "rain_mm": 1.6
             },
             "night": {
               "snow_cm": 0.0,
               "temp_c": 14.8,
               "wind_kmh": 3.6,
-              "wind_dir": "ENE",
-              "freeze_m": 4398.3,
-              "visibility_m": 26813.3,
-              "rain_mm": 0.4
+              "wind_dir": "SW",
+              "freeze_m": 4418.3,
+              "visibility_m": 29060.0,
+              "rain_mm": 0.6
             }
           },
-          "condition": "Tormenta"
+          "condition": "Tormenta con granizo"
         },
         {
           "date": "2027-01-03",
           "snow_cm": 0,
-          "temp_max": 18.0,
-          "temp_min": 11.8,
-          "wind_max_kmh": 8.5,
+          "temp_max": 17.6,
+          "temp_min": 12.2,
+          "wind_max_kmh": 8.7,
           "wind_dir": "WSW",
           "precip_mm": 1.3,
-          "precip_prob": 97,
+          "precip_prob": 100,
           "weathercode": 53,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 14.8,
+              "temp_c": 14.9,
               "wind_kmh": 3.7,
               "wind_dir": "NE",
-              "freeze_m": 4313.3,
-              "visibility_m": 51630.0,
+              "freeze_m": 4270.0,
+              "visibility_m": 49606.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 16.4,
-              "wind_kmh": 6.4,
+              "temp_c": 15.7,
+              "wind_kmh": 6.1,
               "wind_dir": "W",
-              "freeze_m": 4331.7,
-              "visibility_m": 21540.0,
+              "freeze_m": 4293.3,
+              "visibility_m": 13043.3,
               "rain_mm": 1.2
             },
             "night": {
               "snow_cm": 0.0,
               "temp_c": 15.1,
-              "wind_kmh": 3.5,
-              "wind_dir": "SSW",
-              "freeze_m": 4388.3,
-              "visibility_m": 40393.3,
+              "wind_kmh": 3.7,
+              "wind_dir": "SW",
+              "freeze_m": 4358.3,
+              "visibility_m": 43496.7,
               "rain_mm": 0.1
             }
           },
@@ -2183,53 +2183,53 @@
         {
           "date": "2027-01-04",
           "snow_cm": 0,
-          "temp_max": 18.6,
-          "temp_min": 11.9,
-          "wind_max_kmh": 10.1,
-          "wind_dir": "SW",
-          "precip_mm": 2.0,
+          "temp_max": 18.8,
+          "temp_min": 11.7,
+          "wind_max_kmh": 10.8,
+          "wind_dir": "WSW",
+          "precip_mm": 3.0,
           "precip_prob": 100,
-          "weathercode": 53,
+          "weathercode": 80,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 15.6,
+              "temp_c": 15.5,
               "wind_kmh": 3.7,
               "wind_dir": "ENE",
-              "freeze_m": 4391.7,
-              "visibility_m": 52523.3,
+              "freeze_m": 4431.7,
+              "visibility_m": 52556.7,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 17.1,
-              "wind_kmh": 7.1,
-              "wind_dir": "SW",
-              "freeze_m": 4373.3,
-              "visibility_m": 22116.7,
-              "rain_mm": 1.2
+              "temp_c": 17.3,
+              "wind_kmh": 8.8,
+              "wind_dir": "W",
+              "freeze_m": 4391.7,
+              "visibility_m": 20933.3,
+              "rain_mm": 1.5
             },
             "night": {
               "snow_cm": 0.0,
               "temp_c": 14.8,
-              "wind_kmh": 3.2,
-              "wind_dir": "SSW",
-              "freeze_m": 4388.3,
-              "visibility_m": 26650.0,
-              "rain_mm": 0.8
+              "wind_kmh": 2.9,
+              "wind_dir": "SW",
+              "freeze_m": 4375.0,
+              "visibility_m": 25063.3,
+              "rain_mm": 1.5
             }
           },
-          "condition": "Llovizna"
+          "condition": "Chaparrones leves"
         },
         {
           "date": "2027-01-05",
           "snow_cm": 0,
-          "temp_max": 16.7,
-          "temp_min": 11.6,
-          "wind_max_kmh": 10.5,
+          "temp_max": 17.1,
+          "temp_min": 11.8,
+          "wind_max_kmh": 11.1,
           "wind_dir": "WSW",
-          "precip_mm": 2.7,
+          "precip_mm": 2.4,
           "precip_prob": 100,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
@@ -2237,29 +2237,29 @@
             "am": {
               "snow_cm": 0.0,
               "temp_c": 15.0,
-              "wind_kmh": 3.7,
+              "wind_kmh": 3.3,
               "wind_dir": "WSW",
-              "freeze_m": 4340.0,
-              "visibility_m": 34163.3,
+              "freeze_m": 4420.0,
+              "visibility_m": 32973.3,
               "rain_mm": 0.0
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 15.5,
-              "wind_kmh": 9.5,
+              "temp_c": 15.9,
+              "wind_kmh": 9.8,
               "wind_dir": "WSW",
-              "freeze_m": 4211.7,
-              "visibility_m": 8103.3,
+              "freeze_m": 4346.7,
+              "visibility_m": 11303.3,
               "rain_mm": 1.7
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 12.6,
-              "wind_kmh": 3.9,
+              "temp_c": 12.8,
+              "wind_kmh": 3.2,
               "wind_dir": "SW",
-              "freeze_m": 4046.7,
-              "visibility_m": 20313.3,
-              "rain_mm": 1.0
+              "freeze_m": 4125.0,
+              "visibility_m": 20616.7,
+              "rain_mm": 0.7
             }
           },
           "condition": "Llovizna leve"
@@ -2267,41 +2267,41 @@
         {
           "date": "2027-01-06",
           "snow_cm": 0,
-          "temp_max": 15.1,
+          "temp_max": 16.0,
           "temp_min": 10.2,
-          "wind_max_kmh": 10.9,
+          "wind_max_kmh": 12.9,
           "wind_dir": "WSW",
-          "precip_mm": 4.5,
-          "precip_prob": 98,
+          "precip_mm": 4.2,
+          "precip_prob": 94,
           "weathercode": 53,
           "cumulative_snow_cm": 0,
           "periods": {
             "am": {
               "snow_cm": 0.0,
-              "temp_c": 13.2,
-              "wind_kmh": 4.9,
+              "temp_c": 13.1,
+              "wind_kmh": 4.5,
               "wind_dir": "SW",
-              "freeze_m": 4091.7,
-              "visibility_m": 36320.0,
-              "rain_mm": 0.2
+              "freeze_m": 4113.3,
+              "visibility_m": 37063.3,
+              "rain_mm": 0.6
             },
             "pm": {
               "snow_cm": 0.0,
-              "temp_c": 14.7,
-              "wind_kmh": 10.5,
-              "wind_dir": "W",
-              "freeze_m": 4178.3,
-              "visibility_m": 7690.0,
-              "rain_mm": 2.5
+              "temp_c": 15.2,
+              "wind_kmh": 11.4,
+              "wind_dir": "WSW",
+              "freeze_m": 4185.0,
+              "visibility_m": 18300.0,
+              "rain_mm": 1.8
             },
             "night": {
               "snow_cm": 0.0,
-              "temp_c": 11.4,
-              "wind_kmh": 5.0,
-              "wind_dir": "WSW",
-              "freeze_m": 4183.3,
-              "visibility_m": 22323.3,
-              "rain_mm": 1.8
+              "temp_c": 11.8,
+              "wind_kmh": 5.3,
+              "wind_dir": "SW",
+              "freeze_m": 4166.7,
+              "visibility_m": 25423.3,
+              "rain_mm": 1.5
             }
           },
           "condition": "Llovizna"
@@ -2314,7 +2314,7 @@
           "wind_max_kmh": 8.8,
           "wind_dir": "SW",
           "precip_mm": 2.4,
-          "precip_prob": 80,
+          "precip_prob": 87,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2323,7 +2323,7 @@
               "temp_c": 13.9,
               "wind_kmh": 4.9,
               "wind_dir": "SSW",
-              "freeze_m": 4185.0,
+              "freeze_m": 4070.0,
               "visibility_m": 45213.3,
               "rain_mm": 0.2
             },
@@ -2332,7 +2332,7 @@
               "temp_c": 15.1,
               "wind_kmh": 7.8,
               "wind_dir": "W",
-              "freeze_m": 4213.3,
+              "freeze_m": 3998.3,
               "visibility_m": 21740.0,
               "rain_mm": 1.0
             },
@@ -2341,7 +2341,7 @@
               "temp_c": 12.5,
               "wind_kmh": 3.3,
               "wind_dir": "SSE",
-              "freeze_m": 4064.6,
+              "freeze_m": 4026.7,
               "visibility_m": 27840.0,
               "rain_mm": 1.2
             }
@@ -2356,7 +2356,7 @@
           "wind_max_kmh": 7.4,
           "wind_dir": "SW",
           "precip_mm": 0,
-          "precip_prob": 50,
+          "precip_prob": 78,
           "weathercode": 3,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2365,7 +2365,7 @@
               "temp_c": 15.3,
               "wind_kmh": 2.7,
               "wind_dir": "SSW",
-              "freeze_m": 3981.7,
+              "freeze_m": 4107.9,
               "visibility_m": 43443.3,
               "rain_mm": 0.0
             },
@@ -2374,7 +2374,7 @@
               "temp_c": 17.1,
               "wind_kmh": 6.6,
               "wind_dir": "WSW",
-              "freeze_m": 4026.7,
+              "freeze_m": 4151.7,
               "visibility_m": 43473.3,
               "rain_mm": 0.0
             },
@@ -2383,7 +2383,7 @@
               "temp_c": 14.4,
               "wind_kmh": 2.2,
               "wind_dir": "SW",
-              "freeze_m": 4165.0,
+              "freeze_m": 4230.0,
               "visibility_m": 34290.0,
               "rain_mm": 0.0
             }
@@ -2398,7 +2398,7 @@
           "wind_max_kmh": 4.4,
           "wind_dir": "WSW",
           "precip_mm": 3.0,
-          "precip_prob": 63,
+          "precip_prob": 72,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2407,7 +2407,7 @@
               "temp_c": 14.9,
               "wind_kmh": 3.5,
               "wind_dir": "SW",
-              "freeze_m": 4273.3,
+              "freeze_m": 4348.3,
               "visibility_m": 41350.0,
               "rain_mm": 0.4
             },
@@ -2416,7 +2416,7 @@
               "temp_c": 16.1,
               "wind_kmh": 1.9,
               "wind_dir": "WNW",
-              "freeze_m": 4283.3,
+              "freeze_m": 4258.3,
               "visibility_m": 19233.3,
               "rain_mm": 1.4
             },
@@ -2425,7 +2425,7 @@
               "temp_c": 13.4,
               "wind_kmh": 2.2,
               "wind_dir": "WSW",
-              "freeze_m": 4263.3,
+              "freeze_m": 4333.3,
               "visibility_m": 32646.7,
               "rain_mm": 1.2
             }
@@ -2440,7 +2440,7 @@
           "wind_max_kmh": 10.6,
           "wind_dir": "WSW",
           "precip_mm": 0,
-          "precip_prob": 63,
+          "precip_prob": 68,
           "weathercode": 2,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2449,7 +2449,7 @@
               "temp_c": 15.9,
               "wind_kmh": 2.9,
               "wind_dir": "SW",
-              "freeze_m": 4145.0,
+              "freeze_m": 4218.3,
               "visibility_m": 37000.0,
               "rain_mm": 0.0
             },
@@ -2458,7 +2458,7 @@
               "temp_c": 18.2,
               "wind_kmh": 9.4,
               "wind_dir": "W",
-              "freeze_m": 4106.7,
+              "freeze_m": 4158.3,
               "visibility_m": 40600.0,
               "rain_mm": 0.0
             },
@@ -2467,7 +2467,7 @@
               "temp_c": 15.2,
               "wind_kmh": 2.9,
               "wind_dir": "WSW",
-              "freeze_m": 4175.0,
+              "freeze_m": 4233.3,
               "visibility_m": 38063.3,
               "rain_mm": 0.0
             }
@@ -2491,7 +2491,7 @@
               "temp_c": 16.4,
               "wind_kmh": 3.5,
               "wind_dir": "SW",
-              "freeze_m": 4336.7,
+              "freeze_m": 4378.3,
               "visibility_m": 44300.0,
               "rain_mm": 0.2
             },
@@ -2500,7 +2500,7 @@
               "temp_c": 18.6,
               "wind_kmh": 9.2,
               "wind_dir": "W",
-              "freeze_m": 4288.3,
+              "freeze_m": 4346.7,
               "visibility_m": 17396.7,
               "rain_mm": 0.8
             },
@@ -2509,7 +2509,7 @@
               "temp_c": 15.5,
               "wind_kmh": 3.4,
               "wind_dir": "SSW",
-              "freeze_m": 4390.0,
+              "freeze_m": 4458.3,
               "visibility_m": 26116.7,
               "rain_mm": 0.8
             }
@@ -2524,7 +2524,7 @@
           "wind_max_kmh": 11.1,
           "wind_dir": "WSW",
           "precip_mm": 0,
-          "precip_prob": 51,
+          "precip_prob": 60,
           "weathercode": 1,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2533,7 +2533,7 @@
               "temp_c": 16.7,
               "wind_kmh": 3.1,
               "wind_dir": "WSW",
-              "freeze_m": 4631.7,
+              "freeze_m": 4495.0,
               "visibility_m": 35610.0,
               "rain_mm": 0.0
             },
@@ -2542,7 +2542,7 @@
               "temp_c": 18.7,
               "wind_kmh": 9.9,
               "wind_dir": "W",
-              "freeze_m": 4655.0,
+              "freeze_m": 4480.0,
               "visibility_m": 26810.0,
               "rain_mm": 0.0
             },
@@ -2551,7 +2551,7 @@
               "temp_c": 16.2,
               "wind_kmh": 3.9,
               "wind_dir": "SSW",
-              "freeze_m": 4686.7,
+              "freeze_m": 4560.0,
               "visibility_m": 20263.3,
               "rain_mm": 0.0
             }
@@ -2566,7 +2566,7 @@
           "wind_max_kmh": 13.0,
           "wind_dir": "WSW",
           "precip_mm": 3.6,
-          "precip_prob": 63,
+          "precip_prob": 64,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2575,7 +2575,7 @@
               "temp_c": 14.8,
               "wind_kmh": 5.3,
               "wind_dir": "SW",
-              "freeze_m": 4751.7,
+              "freeze_m": 4631.7,
               "visibility_m": 37140.0,
               "rain_mm": 0.4
             },
@@ -2584,7 +2584,7 @@
               "temp_c": 15.4,
               "wind_kmh": 11.6,
               "wind_dir": "W",
-              "freeze_m": 4758.3,
+              "freeze_m": 4623.3,
               "visibility_m": 16256.7,
               "rain_mm": 1.6
             },
@@ -2593,7 +2593,7 @@
               "temp_c": 12.2,
               "wind_kmh": 5.1,
               "wind_dir": "W",
-              "freeze_m": 4771.7,
+              "freeze_m": 4608.3,
               "visibility_m": 23186.7,
               "rain_mm": 1.6
             }
@@ -2608,7 +2608,7 @@
           "wind_max_kmh": 11.4,
           "wind_dir": "WSW",
           "precip_mm": 0.6,
-          "precip_prob": 71,
+          "precip_prob": 67,
           "weathercode": 51,
           "cumulative_snow_cm": 0,
           "periods": {
@@ -2617,7 +2617,7 @@
               "temp_c": 14.8,
               "wind_kmh": 3.8,
               "wind_dir": "SSE",
-              "freeze_m": 4508.3,
+              "freeze_m": 4481.7,
               "visibility_m": 43233.3,
               "rain_mm": 0.0
             },
@@ -2626,7 +2626,7 @@
               "temp_c": 17.2,
               "wind_kmh": 9.9,
               "wind_dir": "W",
-              "freeze_m": 4423.3,
+              "freeze_m": 4390.0,
               "visibility_m": 21743.3,
               "rain_mm": 0.2
             },
@@ -2635,7 +2635,7 @@
               "temp_c": 14.3,
               "wind_kmh": 4.3,
               "wind_dir": "W",
-              "freeze_m": 4423.3,
+              "freeze_m": 4506.7,
               "visibility_m": 34640.0,
               "rain_mm": 0.4
             }
